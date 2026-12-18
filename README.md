@@ -28,10 +28,12 @@ This theme uses Omarchy's centralized `colors.toml` palette to automatically the
 ## Wallpapers & Intro Videos
 
 - `backgrounds/01-crimson-fuji.jpg` (+ `backgrounds/intros/01-crimson-fuji.mp4`)
+- `backgrounds/02-pagoda-eaves.jpg` (+ `backgrounds/intros/02-pagoda-eaves.mp4`)
 
 Silent 1080p H.264 intro videos (`backgrounds/intros/*.mp4`, ~3.5s, 30fps) are included for each wallpaper, fading in from `#fafafa` with a subtle zoom-out that settles on the final still frame.
 
 ![01-crimson-fuji](backgrounds/01-crimson-fuji.jpg)
+![02-pagoda-eaves](backgrounds/02-pagoda-eaves.jpg)
 
 ---
 
